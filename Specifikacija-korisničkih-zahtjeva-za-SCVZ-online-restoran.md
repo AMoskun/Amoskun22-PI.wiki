@@ -124,5 +124,8 @@ NFZ-3: Sustav će moći osigurati simulativno korištenje najmanje 40 osoba.
 ## 5.2. Skica recenzije
 ![recenzija](https://github.com/AMoskun/Amoskun22-PI/assets/162801980/0d93776a-b310-43cc-add8-fa372eb8aee8)
 
-## 5.3. Skica izbornika
+## 5.3. Skica izbornika za recenziju
 ![Izbornik](https://github.com/AMoskun/Amoskun22-PI/assets/162801980/7f8126bf-26c0-4f52-bc6c-d570502df4b6)
+
+## 5.4. Skica izbornika za narudžbu
+![nardzba](https://github.com/AMoskun/Amoskun22-PI/assets/162801980/409df71c-42ea-4af4-8bfc-2fa00d4636b6)
