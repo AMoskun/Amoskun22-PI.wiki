@@ -104,6 +104,15 @@ Način provjere|Treba provjeriti dopušta li sustav da se narudžba provede ako 
 Prioritet|3
 Izvor|Vlasnik Studentskog restorana Varaždin
 
+identifikator|FZ-9
+-|-
+Zahtjev|Sustav će poslati vlasniku restorana obavijest kada recenzije jela postanu previše negativne
+Obrazloženje|Ako prosječna ocjena nekog jela, koje ima više od 22 recenzije, u bilo kojem trenutku padne ispod 1.5, sustav će poslati vlasniku restorana određenu obavijest.
+Način provjere|Treba provijeriti pošalje li se obavijest kada srednja ocjena nekog jela prođe ispod 1.5, kada to jelo ima manje od 23 recenzija i pošalje li se kada jelo ima više od 22 recenzije. 
+Prioritet|1
+Izvor|Vlasnik Studentskog restorana Varaždin
+
+
 ## 3.1. Dinamika realizacije zahtjeva
 Zahtjevi prioriteta 1 i 2 biti će realizirani u prvoj verziji softvera dok se zahtjevi FZ-7 i FZ-8 planirani za naredne verzije softvera.
 
