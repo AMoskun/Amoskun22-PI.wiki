@@ -2,41 +2,41 @@
 ## 1.1. Svrha
 Ovaj dokument treba služiti programerima koji će raditi na programskom riješenju Sustava za praćenje narudžbi u studentskom restoranu kao popis specifikacija koje programsko riješenje treba ispuniti.
 
-
 ## 1.2. Opseg
 Programsko riješenje ovog projekta, na koje će se ovaj dokument od sada nadalje referirati imenom "SCVZ online restoran", implementirati će se kao nadogradnja postojećoj SCVZ web stranici za studentski restoran. Novi sustav SCVZ online restoran će omogučiti korisnicima da jela koja su naručili u Studentskom restoranu Varaždin ocijene na skali od 1 do 5 i daju svoja mišljenja osoblju restorana. Uz to SCVZ online restoran će omogućiti pregled rezultata ocjenjivanja mogućih jela te naručivanje jela iz Studentskog restorana Varaždin online. Ove funkcije korisnicima će olakšati davanje feedback-a o jelima Studentskog restorana Varaždin, smanjiti gužve u restoranu i time uvelike povečati zadovoljstvo korisnika restorana.
-
 
 ## 1.3. Definicije, akronimi, skraćenice
 * SCVZ - "Studentski Centar Varaždin" 
 * UNIZG - "Sveučilište u Zagrebu"
-
+* ISVU - "Informacijski sustav visokih učilišta"
 
 ## 1.4. Reference
-Web stranica SCVZ-a _https://www.scvz.unizg.hr/_
-
+1. Web stranica SCVZ-a _https://www.scvz.unizg.hr/_
+2. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841
+3. Dokument s korisničkim zahtjevima
 
 ## 1.5.	Struktura dokumenta
+2. poglavlje: Dokument će staviti SCVZ online restoran u kontekst te opisati njegovu okolinu. Opisati će korisnike koji će se služiti sustavom te druge Sustave s kojima će SCVZ online restoran komunicirati. Također će opisati i funkcije koje će SCVZ online restoran obavljati, bez da ulazi u detalje. Na kraju će u dokumentu biti navedeni mogući problemi i poteškoće u izradi SCVZ online restorana.
+3. poglavlje: Dokument će navesti sve bitne funkcije i detaljno opisati kako svaka pojedina funkcija mora raditi, kako ju testirati te za koju verziju sustava je planirana.
+4. poglavlje: Dokument će definirati sve nefunkcionalne zahtjeve koje krajnji proizvod mora zadovoljiti.
+5. poglavlje: Dokument će prikazati skice zaslona koje pokazuju kako će vizualno izgledati interakcija SCVZ online restorana s korisnikom.
 
 
 # 2. OPĆENITI OPIS
 ## 2.1. Perspektiva proizvoda
 SCVZ online restoran biti će dio web stranice Studentskog restorana Varaždin na adresi _https://www.scvz.unizg.hr/jelovnik-varazdin/_. Na toj adresi, gdje korisnici trenutno mogu pogledati jelovnik za svaki dan, naručitelj traži da se na stranicu doda novi sustav koji vodi korisnika u proces narudžbe. Sustav SCVZ online restoran koristiti će se podatcima iz sustava za praćenje transakcija i baze podataka Studentskog restorana Varaždin, kao što su cijenik i trenutni broj narudžbi. SCVZ narudžbe se također moraju služiti stranim sustavima za online bankovno plaćanje.
 
-
 ## 2.2. Funkcije proizvoda
 SCVZ online restoran mora ponuditi korisniku interaktivni cijenik dostupnih jela. Iz cjenika bi korisnik mogao odabrati proizvode te ih naručiti ili ocijeniti, ako je to moguće. Sustav SCVZ online restoran poslao bi recenziju ili narudžbu u bazu podataka restorana i, ako je korisnik naručio jelo, otvorio bi praćenje stanja narudžbe uživo.
-
 
 ## 2.3. Karakteristike korisnika
 Korisnici SCVZ online restorana biti će isključivo studenti. Od tih studenata očekuje se osnovno razumijevanje računalnih sustava i korištenja rličitim softverima. Studenti će također imati očekivanja od softvera temeljena na prijašnjim iskustvima s online kupovinom.
 
-
 ## 2. 4. Ograničenja
-SCVZ online restoran koristiti će se sustavima online bankarstva te mora imati sigurnu vezu s tim sutavima radi zaštite osobnih podatatka.
-
+SCVZ online restoran koristiti će se sustavima online bankarstva te mora imati sigurnu vezu s tim sutavima radi zaštite osobnih podatatka. Pošto su ostali podatci, kojima će se sam SCVZ online restoran koristiti, javni, ne postoje nikakva druga ograničenja koja bi mogla izazvati probleme.
 
 ## 2. 5. Pretpostavke i ovisnosti
+Ne predviđaju se nikakve ekonomske ili tehnološke promjene koje bi utjecale na razvoj SCVZ online restorana.
 
 
 # 3. FUNKCIONALNI ZAHTJEVI
@@ -107,14 +107,22 @@ Izvor|Vlasnik Studentskog restorana Varaždin
 ## 3.1. Dinamika realizacije zahtjeva
 Zahtjevi prioriteta 1 i 2 biti će realizirani u prvoj verziji softvera dok se zahtjevi FZ-7 i FZ-8 planirani za naredne verzije softvera.
 
-
 # 4. NEFUNKCIONALNI ZAHTJEVI
 ## 4.1. Izgled softvera
 NFZ-1:  Sustav će imati grafičko sučelje kojim će se korisnik koristiti.
 
 ## 4.2. Performanse softvera
 NFZ-2: Sustav će biti dostupan 24 sati svaki dan.
+
 NFZ-3: Sustav će moći osigurati simulativno korištenje najmanje 40 osoba.
 
 
-5. SKICE ZASLONA
+# 5. SKICE ZASLONA
+## 5.1. Skica prijave u sustav
+![prijava](https://github.com/AMoskun/Amoskun22-PI/assets/162801980/30370ba9-585e-4ff2-8cf1-c562afcadbfb)
+
+## 5.2. Skica recenzije
+![recenzija](https://github.com/AMoskun/Amoskun22-PI/assets/162801980/0d93776a-b310-43cc-add8-fa372eb8aee8)
+
+## 5.3. Skica izbornika
+![Izbornik](https://github.com/AMoskun/Amoskun22-PI/assets/162801980/7f8126bf-26c0-4f52-bc6c-d570502df4b6)
